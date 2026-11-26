@@ -1,0 +1,22 @@
+:root {
+  --bg: #0a0a0c;
+  --panel: #141417;
+  --panel-2: #1a1a1f;
+  --line: #26262b;
+  --text: #f2f2f5;
+  --dim: #8a8a94;
+  --hot: #ff5a4c;
+  --warm: #ffa34c;
+  --pivot: #c77dff;
+  --ok: #35d07f;
+  --accent: #4c8dff;
+  --bar: #3a3a44;
+
+  --radius: 14px;
+  --gap: 20px;
+
+  --font-sans: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+
+  color-scheme: dark;
+}

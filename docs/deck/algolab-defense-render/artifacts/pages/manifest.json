@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "libreoffice",
+  "source": "saved",
+  "inputPath": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense.pptx",
+  "sourceSha256": "7695372e63fad17add3a12d4b3d3dcc16ff257b1921977cc98ae952fc1b58bcb",
+  "dpi": 108,
+  "pageCount": 9,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0001.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 44070
+    },
+    {
+      "index": 2,
+      "page": 2,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0002.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 46457
+    },
+    {
+      "index": 3,
+      "page": 3,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0003.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 26309
+    },
+    {
+      "index": 4,
+      "page": 4,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0004.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 54301
+    },
+    {
+      "index": 5,
+      "page": 5,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0005.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 48065
+    },
+    {
+      "index": 6,
+      "page": 6,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0006.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 54282
+    },
+    {
+      "index": 7,
+      "page": 7,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0007.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 47808
+    },
+    {
+      "index": 8,
+      "page": 8,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0008.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 51923
+    },
+    {
+      "index": 9,
+      "page": 9,
+      "path": "E:\\ASheep'sBFS\\TaskArea\\Study\\algolab\\docs\\deck\\algolab-defense-render\\artifacts\\pages\\page-0009.png",
+      "width": 1441,
+      "height": 811,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0666666666666,
+        "height": 720.0666666666667
+      },
+      "byteLength": 24221
+    }
+  ],
+  "missingFonts": []
+}

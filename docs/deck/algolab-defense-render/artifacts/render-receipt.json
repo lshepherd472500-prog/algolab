@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "producer": "dsh-ppt-render",
+  "status": "rendered",
+  "visual": "not-verified",
+  "createdAt": "2026-11-25T13:50:41.871Z",
+  "renderer": {
+    "package": "@deepseek-ai/libreoffice-kit",
+    "version": "0.1.5",
+    "backend": "native"
+  },
+  "source": {
+    "sha256": "7695372e63fad17add3a12d4b3d3dcc16ff257b1921977cc98ae952fc1b58bcb",
+    "byteLength": 35387
+  },
+  "format": "png",
+  "slideCount": 9,
+  "missingFonts": [],
+  "pngs": [
+    {
+      "page": 1,
+      "file": "pages/page-0001.png",
+      "byteLength": 44070,
+      "sha256": "6299027240f74162673171f5b969d010d2c3d544d44e2d85972989ea2849a5ba",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 2,
+      "file": "pages/page-0002.png",
+      "byteLength": 46457,
+      "sha256": "46dbb76a203e24e68775c5c4d1f09bd763cd27c648aaabd9710631adf84d8684",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 3,
+      "file": "pages/page-0003.png",
+      "byteLength": 26309,
+      "sha256": "cef1dfde200caa81d29028afd3d9ad95a7b59354c2188c1d74e2734058b7120c",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 4,
+      "file": "pages/page-0004.png",
+      "byteLength": 54301,
+      "sha256": "f5fcfe53bd736f70c078215cdbf09beffd48f5200ec5cdf97df5555ee1890b3a",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 5,
+      "file": "pages/page-0005.png",
+      "byteLength": 48065,
+      "sha256": "88af0882058e25b91e504cb4288727efe1d72964be40102db63ba432261ce369",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 6,
+      "file": "pages/page-0006.png",
+      "byteLength": 54282,
+      "sha256": "995e7127e8cb43377dc3bd8b4cd098eca1a966f16656546be2bd9715b73cf338",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 7,
+      "file": "pages/page-0007.png",
+      "byteLength": 47808,
+      "sha256": "dde5266e03bafc7a5469bc8ddcecfabc65257d0609e398d1d6e4ad2ee40b68a4",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 8,
+      "file": "pages/page-0008.png",
+      "byteLength": 51923,
+      "sha256": "8cd9577f6f04642ec12cd7282a2f49efb97d1aa3a495d78fdb286c1a1d05fe3b",
+      "width": 1441,
+      "height": 811
+    },
+    {
+      "page": 9,
+      "file": "pages/page-0009.png",
+      "byteLength": 24221,
+      "sha256": "47da6f5c7c9786f7b6276e625fc77f1ffe42f4218e76fbedfdd0592dde74ba5b",
+      "width": 1441,
+      "height": 811
+    }
+  ],
+  "manifest": {
+    "file": "pages/manifest.json",
+    "byteLength": 3765,
+    "sha256": "381662754ee609912abba2365f56698d3e70133217bf149e4b911c439f43a825"
+  }
+}
